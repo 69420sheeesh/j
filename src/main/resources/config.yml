@@ -1,0 +1,5 @@
+# Seconds a player may stay airborne without dropping below where they took off
+max-air-seconds: 3
+# Fastest movement allowed, in blocks per tick (3 = 60 blocks per second)
+max-speed-blocks-per-tick: 3.0
+exempt-ops: true
